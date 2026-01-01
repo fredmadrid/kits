@@ -9,7 +9,7 @@
 "use strict";
 (function ($) {
     $(document).ready(function () {
-        var sliders = $("section.alpins-slider");
+        var sliders = $("section.Dealeo-slider");
         $(sliders).on("mouseenter", ".glide__slide:not(.glide__slide--clone)", function () {
             var slider = $(this).closest("section").find(".background-slider");
             $(slider).find(" > div").addClass("remove-active").eq($(this).index()).addClass("active").removeClass("remove-active");

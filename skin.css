@@ -7,7 +7,7 @@
 */
 
 @import url('https://fonts.googleapis.com/css?family=Montserrat:500,600,700,800');
-
+@import url('https://fonts.googleapis.com/css?family=Syne:500,600,700,800');
 /*
 -------------------------------------------------------------------
 COLORS
@@ -19,54 +19,54 @@ COLORS
 }
 
 body, header h2, h1, h2, h3, h4, h5, h6, .input-text, .input-select, .input-textarea, .icon-list span, .icon-list span a, .social-links a i, .glide__arrow, .search-bar input[type=submit], .menu-inner li > a, .accordion-list > li > a, .cnt-box-blog-side .icon-list a, .cnt-box-blog-top .icon-list a, .list-nav a, .media-box-down .caption h2, .media-box-down .caption p {
-    color: #13304a;
+    color: #000000;
 }
 
-div.cnt-box-info .cnt-info, footer, .cnt-box-testimonials-bubble > p, [class*=box-lightbox].light, .datepicker-panel > ul > li, .datepicker-panel > ul[data-view="week"] > li, .datepicker-panel > ul[data-view="week"] > li:hover, .datepicker-top-left, .datepicker-top-right, .datepicker-panel > ul > li.disabled, .datepicker-panel > ul > li.disabled:hover, .cnt-box-blog-side .blog-date span:last-child, .cnt-box-blog-top .blog-date span:last-child, .section-home-alpins + section:before, .scroll-menu .shop-menu-cnt .cart-count {
-    background-color: #13304a;
+div.cnt-box-info .cnt-info, footer, .cnt-box-testimonials-bubble > p, [class*=box-lightbox].light, .datepicker-panel > ul > li, .datepicker-panel > ul[data-view="week"] > li, .datepicker-panel > ul[data-view="week"] > li:hover, .datepicker-top-left, .datepicker-top-right, .datepicker-panel > ul > li.disabled, .datepicker-panel > ul > li.disabled:hover, .cnt-box-blog-side .blog-date span:last-child, .cnt-box-blog-top .blog-date span:last-child, .section-home-Dealeo + section:before, .scroll-menu .shop-menu-cnt .cart-count {
+    background-color: #000000;
 }
 
 .cnt-box-testimonials-bubble > p:after {
-    border-right-color: #13304a;
+    border-right-color: #000000;
 }
 
 .tab-nav li.active a, .tab-nav li:hover a {
-    background-color: #13304a;
-    border-color: #13304a;
+    background-color: #000000;
+    border-color: #000000;
 }
 
-.lan-menu .dropdown > ul > li > a, body > nav.scroll-menu:before, .title > p:before, .title > p:after, .quote .quote-author:before, .cnt-box-info .extra-field, .glide__bullets > button:hover, .glide__bullets > button.glide__bullet--active, .controls-right .glide__bullet, .media-box-reveal .extra-field, .media-box .caption h3:before, .bg-color, body main > section.bg-color, nav .dropdown > ul > li > a, body > header h2:after, body > header h2:before, .controls-out.arrows-left .glide__arrow:hover, .menu-cnt > ul > li > ul li > a, .album-box .caption h3:after, .menu-inner li:before, .cnt-box-blog-side .blog-date, .cnt-box-blog-top .blog-date, .section-home-alpins .glide__arrow, .menu-inner:not(.menu-inner-vertical) .dropdown ul > li > a, .step-item:before, .step-item > span, .shop-menu-cnt .cart-count {
-    background-color: #379cf4;
+.lan-menu .dropdown > ul > li > a, body > nav.scroll-menu:before, .title > p:before, .title > p:after, .quote .quote-author:before, .cnt-box-info .extra-field, .glide__bullets > button:hover, .glide__bullets > button.glide__bullet--active, .controls-right .glide__bullet, .media-box-reveal .extra-field, .media-box .caption h3:before, .bg-color, body main > section.bg-color, nav .dropdown > ul > li > a, body > header h2:after, body > header h2:before, .controls-out.arrows-left .glide__arrow:hover, .menu-cnt > ul > li > ul li > a, .album-box .caption h3:after, .menu-inner li:before, .cnt-box-blog-side .blog-date, .cnt-box-blog-top .blog-date, .section-home-Dealeo .glide__arrow, .menu-inner:not(.menu-inner-vertical) .dropdown ul > li > a, .step-item:before, .step-item > span, .shop-menu-cnt .cart-count {
+    background-color: #F2006D;
 }
 
-.section-home-alpins .glide__bullets .glide__bullet.glide__bullet--active {
-    background-color: #379cf4 !important;
+.section-home-Dealeo .glide__bullets .glide__bullet.glide__bullet--active {
+    background-color: #F2006D !important;
 }
 
 @media (max-width: 991.98px) {
     nav.scroll-menu .menu-cnt {
-        background-color: #379cf4;
+        background-color: #F2006D;
     }
 }
 
 .btn, .icon-links-grid a:hover, .icon-links-button a {
-    background-color: #379cf4;
-    border-color: #379cf4;
+    background-color: #F2006D;
+    border-color: #F2006D;
 }
 
-a, .counter .value span:last-child, .icon-box i, .cnt-box-info .cnt-info > div > span:last-child, .cnt-box-info .bottom-info, .btn-text, .menu-cnt > ul > li:hover > a, nav:not(.menu-transparent) .menu-cnt > ul > li:hover > a, .lan-menu > li:hover > a, nav:not(.menu-transparent) .lan-menu > li:hover > a, .timeline > div:hover .badge p, .cnt-box-team:hover .caption h2, .cnt-box-top-icon > i, .datepicker-panel > ul > li:hover, .extra-field:before, .menu-inner li.active > a, .menu-inner li:hover > a, .table-alpins td:first-child, .accordion-list > li > a:before, .cnt-box-blog-side .icon-list i, .cnt-box-blog-top .icon-list i, .list-nav a:before, .cnt-box .caption p b, .cnt-box-side-icon > i, .countdown h3, .countdown p, nav:not(.menu-transparent) .menu-mini .lan-menu > li:hover > a, nav .icon-list li > i {
-    color: #379cf4;
+a, .counter .value span:last-child, .icon-box i, .cnt-box-info .cnt-info > div > span:last-child, .cnt-box-info .bottom-info, .btn-text, .menu-cnt > ul > li:hover > a, nav:not(.menu-transparent) .menu-cnt > ul > li:hover > a, .lan-menu > li:hover > a, nav:not(.menu-transparent) .lan-menu > li:hover > a, .timeline > div:hover .badge p, .cnt-box-team:hover .caption h2, .cnt-box-top-icon > i, .datepicker-panel > ul > li:hover, .extra-field:before, .menu-inner li.active > a, .menu-inner li:hover > a, .table-Dealeo td:first-child, .accordion-list > li > a:before, .cnt-box-blog-side .icon-list i, .cnt-box-blog-top .icon-list i, .list-nav a:before, .cnt-box .caption p b, .cnt-box-side-icon > i, .countdown h3, .countdown p, nav:not(.menu-transparent) .menu-mini .lan-menu > li:hover > a, nav .icon-list li > i {
+    color: #F2006D;
 }
 
 .breadcrumb li a:hover, .light .breadcrumb li:not(:last-child) a:hover, .light .text-color, .text-color, .menu-inner .dropdown li:hover > a {
-    color: #379cf4 !important;
+    color: #F2006D !important;
 }
 
 form.form-box textarea:focus, form.form-box select:focus, form.form-box input:focus, [data-parallax] .table td, .media-box-half .caption .extra-field + p, .timeline > div .panel, div.timeline > div.inverted .panel:last-child, .search-box-menu > input[type=text]:focus {
-    border-color: #379cf4;
+    border-color: #F2006D;
 }
 
-.lan-menu .dropdown > ul > li:hover > a, .btn:not(.btn-border):hover, .dropdown ul:not(.icon-list) li:hover > a, .menu-cnt > ul > li:hover > a, .lan-menu > li:hover > a, .icon-links-button a:hover, .pagination li.page:hover a, .pagination li.page.active a, .section-home-alpins .glide__arrow:hover, .menu-inner:not(.menu-inner-vertical) .dropdown ul > li:hover > a {
+.lan-menu .dropdown > ul > li:hover > a, .btn:not(.btn-border):hover, .dropdown ul:not(.icon-list) li:hover > a, .menu-cnt > ul > li:hover > a, .lan-menu > li:hover > a, .icon-links-button a:hover, .pagination li.page:hover a, .pagination li.page.active a, .section-home-Dealeo .glide__arrow:hover, .menu-inner:not(.menu-inner-vertical) .dropdown ul > li:hover > a {
     background-color: #3081c8;
 }
 
@@ -284,23 +284,23 @@ main > .section-google-map > .container {
 }
 
 
-.alpins-slider.active .background-slider > div.active:not(.remove-active) {
+.Dealeo-slider.active .background-slider > div.active:not(.remove-active) {
     z-index: 1;
 }
 
-.alpins-slider.active .background-slider > .active {
+.Dealeo-slider.active .background-slider > .active {
     animation: ken-burn-in 10s;
 }
 
 @media (min-width: 994px) {
-    .alpins-slider .glide__bullets {
+    .Dealeo-slider .glide__bullets {
         width: 200px;
         right: -300px;
         left: auto;
         bottom: 5px;
     }
 
-    .alpins-slider .glide__arrow {
+    .Dealeo-slider .glide__arrow {
         right: -345px;
         left: auto;
         bottom: -7px;
@@ -308,15 +308,15 @@ main > .section-google-map > .container {
     }
 }
 
-.alpins-slider .glide__arrow.glide__arrow--left {
+.Dealeo-slider .glide__arrow.glide__arrow--left {
     right: -85px;
 }
 
-.alpins-slider .glide__arrow.glide__arrow--right {
+.Dealeo-slider .glide__arrow.glide__arrow--right {
     margin-left: 110px;
 }
 
-.alpins-slider .glide__bullets > button.glide__bullet--active, .alpins-slider .glide__bullets > button.glide__bullet {
+.Dealeo-slider .glide__bullets > button.glide__bullet--active, .Dealeo-slider .glide__bullets > button.glide__bullet {
     background-color: #FFF;
 }
 
@@ -324,7 +324,7 @@ main > .section-google-map > .container {
     background-color: rgba(83, 98, 111, 0.16);
 }
 
-.alpins-slider .glide__arrow:before {
+.Dealeo-slider .glide__arrow:before {
     color: #FFF;
 }
 
@@ -402,30 +402,30 @@ main > .section-google-map > .container {
     display: block;
 }
 
-.section-home-alpins h1 {
+.section-home-Dealeo h1 {
     position: absolute;
     z-index: 2;
     max-width: 600px;
 }
 
-.section-home-alpins .slider {
+.section-home-Dealeo .slider {
     margin-left: 290px;
     box-shadow: 0 10px 60px -12px rgba(3, 20, 35, 0.79);
     max-width: 500px;
 }
 
-main > section.section-base.section-home-alpins {
+main > section.section-base.section-home-Dealeo {
     background-color: rgb(19, 48, 74);
 }
 
-.section-home-alpins .media-box-full .caption {
+.section-home-Dealeo .media-box-full .caption {
     width: 150px;
     height: 110px;
     background: rgb(55, 156, 244);
     right: -50px;
 }
 
-.section-home-alpins .glide__arrow {
+.section-home-Dealeo .glide__arrow {
     left: -285px;
     bottom: -45px;
     top: auto;
@@ -436,42 +436,42 @@ main > section.section-base.section-home-alpins {
     text-align: center;
 }
 
-.section-home-alpins .glide__arrow:hover {
+.section-home-Dealeo .glide__arrow:hover {
     transform: scale(.95);
 }
 
-.section-home-alpins .glide__arrow--right {
+.section-home-Dealeo .glide__arrow--right {
     left: -220px;
 }
 
-.section-home-alpins .glide__arrow:before {
+.section-home-Dealeo .glide__arrow:before {
     line-height: 50px;
     width: 50px;
     font-size: 33px;
     margin-left: 1px;
 }
 
-.section-home-alpins .glide__arrow--left:before {
+.section-home-Dealeo .glide__arrow--left:before {
     margin-left: -1px;
 }
 
-.section-home-alpins .glide__bullet {
+.section-home-Dealeo .glide__bullet {
     margin: 0 4px;
     height: 6px;
     width: 30px;
     border-radius: 3px;
 }
 
-.section-home-alpins .glide__bullets {
+.section-home-Dealeo .glide__bullets {
     bottom: -40px;
     justify-content: flex-end;
 }
 
-.section-home-alpins + section {
+.section-home-Dealeo + section {
     overflow: visible;
 }
 
-.section-home-alpins + section:before {
+.section-home-Dealeo + section:before {
     content: "";
     position: absolute;
     width: 100%;
@@ -481,11 +481,11 @@ main > section.section-base.section-home-alpins {
     right: 0;
 }
 
-.section-home-alpins + section > .container > div {
+.section-home-Dealeo + section > .container > div {
     margin-top: -50px;
 }
 
-.section-home-alpins [data-to] {
+.section-home-Dealeo [data-to] {
     font-size: 25px;
     line-height: 31px;
 }
@@ -496,14 +496,14 @@ LAYOUT & TYPOGRAPHY
 */
 
 body, textarea {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Syne', sans-serif;
     line-height: 30px;
     font-size: 14px;
     font-weight: 500;
 }
 
 button {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Syne', sans-serif;
 }
 
 h1 + p, h2 + p, p + .btn, p + .btn-text, p + table, p + pre, p + img, p + .row, p + .img-box, p + .media-box, p + .cnt-box, p + .hc-icon-links, p + ul.icon-list, .container > .row + .row, .container > div + p, .container > div + .btn, .table + .btn, .table + .btn-text {
@@ -512,6 +512,7 @@ h1 + p, h2 + p, p + .btn, p + .btn-text, p + table, p + pre, p + img, p + .row, 
 
 h2 + h4 {
     margin-top: 10px;
+      font-family: 'Montserrat', sans-serif;
 }
 
 .row > div > img {
@@ -1932,11 +1933,11 @@ section.no-padding > div > .slider li > .img-box, section.no-padding > div > .sl
     margin: 18px 5px 5px 5px;
 }
 
-.table-alpins, .table-alpins td, .table-alpins th {
+.table-Dealeo, .table-Dealeo td, .table-Dealeo th {
     border-left: none !important;
 }
 
-.table-alpins th {
+.table-Dealeo th {
     font-weight: 800;
     padding-top: 0;
 }
@@ -1987,15 +1988,15 @@ Large devices (desktops, less than 1200px)
         line-height: 75px;
     }
 
-    .section-home-alpins .slider {
+    .section-home-Dealeo .slider {
         margin-left: 180px;
     }
 
-    .section-home-alpins .glide__arrow {
+    .section-home-Dealeo .glide__arrow {
         left: -180px;
     }
 
-    .section-home-alpins .glide__arrow--right {
+    .section-home-Dealeo .glide__arrow--right {
         left: -115px;
     }
 
@@ -2124,11 +2125,11 @@ Medium devices (tablets, less than 992px)
         display: none;
     }
 
-    .section-home-alpins .slider {
+    .section-home-Dealeo .slider {
         margin-bottom: 45px;
     }
 
-    .section-home-alpins + section > .container {
+    .section-home-Dealeo + section > .container {
         padding-top: 50px;
     }
 
@@ -2178,23 +2179,23 @@ Small devices (landscape phones, less than 768px)
 */
 
 @media (max-width: 767.98px) {
-    .section-home-alpins .slider {
+    .section-home-Dealeo .slider {
         margin-left: 25px;
         margin-top: -110px;
         margin-bottom: 100px;
         max-width: calc(100% - 25px);
     }
 
-    .section-home-alpins h1 {
+    .section-home-Dealeo h1 {
         position: relative;
     }
 
-    .section-home-alpins .glide__arrow {
+    .section-home-Dealeo .glide__arrow {
         left: -25px;
         bottom: -59px;
     }
 
-    .section-home-alpins .glide__arrow--right {
+    .section-home-Dealeo .glide__arrow--right {
         left: 38px;
     }
 
@@ -2259,7 +2260,7 @@ Extra small devices (portrait phones, less than 576px)
         white-space: normal;
     }
 
-    .section-home-alpins .slider {
+    .section-home-Dealeo .slider {
         margin-top: -22px;
     }
 
@@ -2358,7 +2359,7 @@ Extra small devices (portrait phones, less than 576px)
         margin-top: 0 !important;
     }
 
-    .section-home-alpins [data-to] {
+    .section-home-Dealeo [data-to] {
         font-size: 30px;
         line-height: 45px;
     }

@@ -168,7 +168,7 @@ form.form-box textarea {
 
 .datepicker-top-left,
 .datepicker-top-right {
-    border-top-color: #379cf4;
+    border-top-color: #F2006D;
 }
 
 .datepicker-top-left:before,
@@ -182,7 +182,7 @@ form.form-box textarea {
 
 .datepicker-top-left:before,
 .datepicker-top-right:before {
-    border-bottom-color: #379cf4;
+    border-bottom-color: #F2006D;
 }
 
 .datepicker-top-left:after,
@@ -193,7 +193,7 @@ form.form-box textarea {
 
 .datepicker-bottom-left,
 .datepicker-bottom-right {
-    border-bottom-color: #379cf4;
+    border-bottom-color: #F2006D;
 }
 
 .datepicker-bottom-left:before,
@@ -207,7 +207,7 @@ form.form-box textarea {
 
 .datepicker-bottom-left:before,
 .datepicker-bottom-right:before {
-    border-top-color: #379cf4;
+    border-top-color: #F2006D;
 }
 
 .datepicker-bottom-left:after,
@@ -263,7 +263,7 @@ form.form-box textarea {
 
 .datepicker-panel > ul > li.picked,
 .datepicker-panel > ul > li.picked:hover {
-    color: #379cf4;
+    color: #F2006D;
 }
 
 .datepicker-panel > ul > li.disabled,
